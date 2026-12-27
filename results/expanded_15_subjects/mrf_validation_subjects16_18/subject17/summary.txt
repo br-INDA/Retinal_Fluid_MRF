@@ -1,0 +1,17 @@
+EXPANDED 15-SUBJECT GMM + MRF VALIDATION: SUBJECT 17
+============================================================
+Training subjects: 1-15
+Validation subject: 17
+Scans evaluated: 14
+Scans skipped: 0
+Prior strength: 0.5
+Lambda smoothness: 2.0
+Fluid prior: 0.0167419419
+Non-fluid prior: 0.9832580581
+
+Mean Dice: 0.558621
+Mean IoU: 0.428703
+Mean Precision: 0.534190
+Mean Recall: 0.614440
+
+These are validation results, not independent test results.

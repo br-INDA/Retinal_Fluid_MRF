@@ -1,0 +1,24 @@
+EXPANDED 15-SUBJECT GMM + MRF VALIDATION SUMMARY
+==========================================================
+GMM training subjects: 1-15
+Validation subjects: [16, 17, 18]
+Total scans evaluated: 40
+Total scans skipped: 0
+Prior strength: 0.5
+Lambda smoothness: 2.0
+Fluid prior: 0.0167419419
+Non-fluid prior: 0.9832580581
+
+Combined scan-level macro averages:
+Mean Dice: 0.455813
+Mean IoU: 0.336467
+Mean Precision: 0.465297
+Mean Recall: 0.506461
+
+Per-subject scan-level means:
+Subject 16: scans=8, skipped=0, Dice=0.534357, IoU=0.401170, Precision=0.634634, Recall=0.473795
+Subject 17: scans=14, skipped=0, Dice=0.558621, IoU=0.428703, Precision=0.534190, Recall=0.614440
+Subject 18: scans=18, skipped=0, Dice=0.340943, IoU=0.235972, Precision=0.336453, Recall=0.436995
+
+These are validation results, not independent test results.
+Subject 16, Scan 3 was previously used for the GMM diagnostic.
