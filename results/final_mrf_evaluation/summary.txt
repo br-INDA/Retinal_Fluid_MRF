@@ -1,0 +1,16 @@
+FINAL MRF + GMM VALIDATION SUMMARY
+=============================================
+Validation subject: 6
+Number of annotated scans: 8
+Prior strength: 0.5
+Lambda smoothness: 2.0
+Fluid prior: 0.0347614783
+Non-fluid prior: 0.9652385217
+
+Mean Dice: 0.090383
+Mean IoU: 0.048298
+Mean Precision: 0.049992
+Mean Recall: 0.575349
+
+Note: Subject 6 was used for parameter tuning. These are
+validation/tuning results, not an independent test-set result.

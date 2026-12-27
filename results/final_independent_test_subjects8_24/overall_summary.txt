@@ -1,0 +1,33 @@
+FROZEN GMM + MRF EVALUATION — SUBJECTS 8–24
+==========================================================
+Parameters were not retrained or tuned in this script.
+Prior strength: 0.5
+Lambda smoothness: 2.0
+Fluid prior: 0.0224908959
+Non-fluid prior: 0.9775091041
+Total expert-scan evaluations: 523
+Skipped scans: 0
+
+Combined scan-macro means (expert-scan observations):
+Dice: 0.348477
+IoU: 0.250611
+Precision: 0.391509
+Recall: 0.362726
+
+Combined pooled pixel metrics:
+Dice: 0.468790
+IoU: 0.306156
+Precision: 0.407339
+Recall: 0.552075
+
+Confusion counts pooled over evaluated expert-scan observations:
+TP: 2308859
+FP: 3359291
+FN: 1873287
+TN: 93652123
+
+IMPORTANT: the two expert annotations are evaluated separately.
+They are not independent subjects, and pooled expert-scan metrics
+must not be described as independent-patient estimates.
+Confirm from project records that Subjects 8–24 were not used in
+any earlier model development before calling them held-out test data.

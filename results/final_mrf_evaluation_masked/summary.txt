@@ -1,0 +1,15 @@
+MASK-ENFORCED GMM + MRF VALIDATION SUMMARY
+================================================
+Validation subject: 6 (previously used for tuning)
+Scans evaluated: 8
+Prior strength: 0.5
+Lambda smoothness: 2.0
+Fluid prior: 0.0224908959
+Non-fluid prior: 0.9775091041
+
+Mean Dice: 0.520314
+Mean IoU: 0.366761
+Mean Precision: 0.521448
+Mean Recall: 0.532219
+
+These are validation results, not independent test results.
