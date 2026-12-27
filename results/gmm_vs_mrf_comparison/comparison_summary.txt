@@ -1,0 +1,12 @@
+GMM ONLY vs GMM + MRF COMPARISON
+=============================================
+Validation subject: 6 (previously used for tuning)
+Scans evaluated: 8
+GMM-only threshold: 0.5
+
+Dice: GMM=0.422469, GMM+MRF=0.520314
+IoU: GMM=0.280889, GMM+MRF=0.366761
+Precision: GMM=0.386015, GMM+MRF=0.521448
+Recall: GMM=0.489851, GMM+MRF=0.532219
+
+These are validation results, not independent test results.
