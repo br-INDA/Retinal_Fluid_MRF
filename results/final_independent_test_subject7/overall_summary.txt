@@ -1,0 +1,18 @@
+INDEPENDENT TEST — SUBJECT 7
+======================================================
+Each expert is evaluated separately. Do not treat the two expert result sets as independent patients/scans.
+
+Expert 1
+Scans evaluated: 17
+Mean Dice: 0.337240
+Mean IoU: 0.229991
+Mean Precision: 0.336095
+Mean Recall: 0.416928
+
+Expert 2
+Scans evaluated: 18
+Mean Dice: 0.317343
+Mean IoU: 0.215784
+Mean Precision: 0.317535
+Mean Recall: 0.399942
+

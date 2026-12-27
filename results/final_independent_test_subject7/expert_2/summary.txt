@@ -1,0 +1,16 @@
+INDEPENDENT TEST SUMMARY — SUBJECT 7
+======================================================
+Expert annotation: ManualFluid2
+Scans evaluated: 18
+Prior strength: 0.5
+Lambda smoothness: 2.0
+Fluid prior: 0.0224908959
+Non-fluid prior: 0.9775091041
+
+Mean Dice: 0.317343
+Mean IoU: 0.215784
+Mean Precision: 0.317535
+Mean Recall: 0.399942
+
+Subject 7 was held out from the stated GMM training subjects (1–5) and Subject 6 validation/tuning.
+Metrics are calculated inside the automatically detected retinal mask; expert annotations are used only for evaluation.
